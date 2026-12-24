@@ -5,7 +5,7 @@ body{margin:0;color:#273e60;background:white;font:17px/1.72 "Inter","Segoe UI",A
 a,b,strong{color:var(--blue)}
 a{text-decoration:none}
 a:hover{text-decoration:underline}
-.hero{text-align:center;padding:48px 18px 42px;background:linear-gradient(#eaf4ff,white 70%)}
+.hero{text-align:center;padding:48px 18px 42px;background:white}
 h1,h2,h3{color:var(--ink);line-height:1.23;letter-spacing:-.03em;text-wrap:balance}
 h1{font-size:clamp(27px,3.2vw,42px);margin:0 auto 23px}
 h1 span{display:block;font-size:1.32em;color:var(--blue);margin-bottom:10px}
