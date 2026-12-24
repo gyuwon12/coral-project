@@ -1,19 +1,3 @@
-const copyButton = document.getElementById('copy-citation');
-copyButton.addEventListener('click', async () => {
-  const status = document.getElementById('copy-status');
-  const citation = document.getElementById('bibtex');
-  try {
-    await navigator.clipboard.writeText(citation.textContent);
-    status.textContent = 'BibTeX copied to clipboard.';
-  } catch {
-    const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(citation);
-    selection.removeAllRanges();
-    selection.addRange(range);
-    status.textContent = 'Citation selected. Press Ctrl+C (or Command+C) to copy.';
-  }
-});
 const sections = [...document.querySelectorAll('main section[id]')];
 const links = [...document.querySelectorAll('.toc a')];
 if ('IntersectionObserver' in window) {
