@@ -1,16 +1,16 @@
-:root{--blue:#1863cc;--ink:#112d57;--soft:#edf5ff;--rule:#dbe6f5;--gray:#4c6281}
+:root{--accent:#00768e;--ink:#163b50;--soft:#e8f8fc;--rule:#d7e9ef;--gray:#4c6976}
 *{box-sizing:border-box}
 html{scroll-padding-top:28px}
-body{margin:0;color:#273e60;background:white;font:17px/1.72 "Inter","Segoe UI",Arial,sans-serif}
-a,b,strong{color:var(--blue)}
+body{margin:0;color:#284859;background:white;font:17px/1.72 "Inter","Segoe UI",Arial,sans-serif}
+a,b,strong{color:var(--accent)}
 a{text-decoration:none}
 a:hover{text-decoration:underline}
 .hero{text-align:center;padding:48px 18px 42px;background:white}
 h1,h2,h3{color:var(--ink);line-height:1.23;letter-spacing:-.03em;text-wrap:balance}
 h1{font-size:clamp(27px,3.2vw,42px);margin:0 auto 23px}
-h1 span{display:block;font-size:1.32em;color:var(--blue);margin-bottom:10px}
+h1 span{display:block;font-size:1.32em;color:#0895af;margin-bottom:10px}
 h1 img{height:1.08em;vertical-align:-.14em;margin-right:10px}
-.venue,.eyebrow,.toc p{font-weight:750;letter-spacing:.12em;color:var(--blue)}
+.venue,.eyebrow,.toc p{font-weight:750;letter-spacing:.12em;color:var(--accent)}
 .venue{font-size:18px;margin:0 0 10px}
 .authors,.logos,.resources{display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:wrap}
 .authors{font-size:20px}
@@ -21,16 +21,16 @@ sup{font-size:.65em;margin:0 3px}
 .logos img{height:auto;width:183px}
 .logos .lab{width:72px}
 .resources{gap:10px}
-.button{border:0;border-radius:40px;background:#135cc6;color:white;padding:11px 19px;font:600 15px Arial}
-em{font:600 10px Arial;color:#d8ecff;margin-left:5px}
+.button{border:0;border-radius:40px;background:#087993;color:white;padding:11px 19px;font:600 15px Arial}
+em{font:600 10px Arial;color:#e4fbff;margin-left:5px}
 .page-layout{max-width:1320px;padding:0 28px;margin:auto;display:grid;grid-template-columns:180px minmax(0,910px);gap:46px}
 .toc{position:sticky;top:40px;align-self:start;padding-top:16px}
 .toc p,.eyebrow{font-size:12px;margin:0 0 12px}
 .toc a{display:block;padding:6px 11px;font-size:14px;color:var(--gray);border-left:2px solid var(--rule)}
-.toc a:hover,.toc .active{color:var(--blue);background:var(--soft);border-color:var(--blue);text-decoration:none}
+.toc a:hover,.toc .active{color:var(--accent);background:var(--soft);border-color:var(--accent);text-decoration:none}
 main{min-width:0}
 section{padding:42px 0;border-top:1px solid var(--rule)}
-#summary{background:linear-gradient(115deg,#edf5ff,#f7fbff);border:1px solid #d3e6ff;padding:28px 34px;border-radius:16px}
+#summary{background:linear-gradient(115deg,#e8f8fc,#f6fdff);border:1px solid #c3e8f1;padding:28px 34px;border-radius:16px}
 h2{font-size:clamp(26px,2.5vw,32px);margin:0 0 18px}
 h3{font-size:21px;margin:32px 0 12px}
 p{margin:0 0 16px}
@@ -46,17 +46,17 @@ main>figure{margin:36px 0}
 .table-wrap{overflow:auto;margin:16px 0 10px;border:1px solid var(--rule);border-radius:10px}
 table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;line-height:1.45;text-align:right;font-variant-numeric:tabular-nums}
 th,td{padding:10px 11px;border-bottom:1px solid var(--rule);white-space:nowrap}
-th{background:#e6f1ff;color:#144c95;font-size:13px}
+th{background:#ddf4fa;color:#125a70;font-size:13px}
 tr:last-child td{border:0}
 td{background:white}
-tr:nth-child(even) td{background:#f7faff}
+tr:nth-child(even) td{background:#f6fbfd}
 td:first-child,th:first-child{text-align:left;position:sticky;left:0}
-#results td:last-child,#results tr:last-child td,#mix tr:last-child td,#cost tr:last-child td,.chosen td{background:#e8f2ff;color:#124992}
+#results td:last-child,#results tr:last-child td,#mix tr:last-child td,#cost tr:last-child td,.chosen td{background:#e0f6fb;color:#0a576e}
 #results tr:last-child td,#mix tr:last-child td,#cost tr:last-child td{font-weight:bold}
-.mix{display:flex;text-align:center;color:#103971;font-size:13px;line-height:1.45;margin:6px 0 18px;border-radius:8px;overflow:hidden}
-.mix div{background:#dbeeff;padding:8px 0;border-right:1px solid white}
-.mix div:nth-child(2){background:#9fcbff}
-.mix div:last-child{background:#2566c1;color:white}
+.mix{display:flex;text-align:center;color:#114759;font-size:13px;line-height:1.45;margin:6px 0 18px;border-radius:8px;overflow:hidden}
+.mix div{background:#d5f3fa;padding:8px 0;border-right:1px solid white}
+.mix div:nth-child(2){background:#99dcee}
+.mix div:last-child{background:#087993;color:white}
 .mix div{flex:1;font-weight:700;padding:13px 0}
 .mix div:first-child{flex:2}
 .mix small{display:block;font-size:13px;font-weight:400}
