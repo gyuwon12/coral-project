@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoRAL Synthesis · ICLR 2027</title>
+<link rel="icon" href="assets/coral.png"><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body id="top"><header class="hero"><p class="venue">ICLR 2027</p>
+<h1><span><img src="assets/coral.png" alt="">CoRAL Synthesis</span>
+Learner-Relative Calibration of Data Complexity Composition for Improving VLM Generalization</h1>
+<div class="authors"><a href="https://gyuwon12.github.io">Gyuwon Park<sup>1</sup></a><a href="https://hyounghk.github.io">Hyounghun Kim<sup>1,2</sup></a></div>
+<div class="affiliations"><p><sup>1</sup>Graduate School of Artificial Intelligence, POSTECH</p><p><sup>2</sup>Department of Computer Science and Engineering, POSTECH</p></div>
+<div class="logos"><img src="assets/postech.jpg" alt="POSTECH" width="1852" height="256"><img class="lab" src="assets/lil.png" alt="LIL" width="791" height="556"></div>
+<div class="resources"><a class="button" href="assets/overview.pdf">▤ Overview</a><a class="button" href="#results">Datasets &amp; Results</a><a class="button secondary" href="#citation">❞ BibTeX</a></div>
+<small>Paper, code and datasets coming soon</small></header>
+<div class="page-layout"><nav class="toc" aria-label="Sections"><p>ON THIS PAGE</p>
+<a class="active" href="#summary">Project summary</a><a href="#study">Data complexity</a><a href="#mix">Finding the right mix</a><a href="#method">CoRAL Synthesis</a><a href="#results">Datasets &amp; results</a><a href="#citation">Citation</a></nav>
+<main>
+<section class="summary" id="summary"><p class="eyebrow">PROJECT SUMMARY</p>
+<h2>How hard should training examples be?</h2>
+<p>A question one vision-language model solves every time may stump another. CoRAL uses each model’s own answers to build a mix of easy, medium and hard questions that helps it generalize to unseen tasks.</p>
+<div class="metrics"><div><b>2:1:1</b>Easy · Medium · Hard</div><div><b>1K vs. 16K</b>CoRAL beats few-shot synthesis</div><div><b>+5.30 pp</b>Across 9 reasoning benchmarks</div></div></section>
+<section id="study"><p class="eyebrow">01 / CONTROLLED STUDY</p>
+<h2>The hardest questions don’t always teach the most</h2>
+<p>We asked the learner to answer each visual question eight times. We then trained models on subsets grouped by the number of correct answers, controlling for data size, quality and diversity. Some smaller subsets outperformed larger ones on unseen benchmarks.</p>
+<figure><a href="assets/complexity.pdf"><img src="assets/complexity.png" alt="Relative performance across correctness counts and training set sizes"></a><figcaption>More correct responses mean an easier question for this learner. The most useful difficulty level varies across tasks and training stages.</figcaption></figure></section>
+<section id="mix"><p class="eyebrow">02 / COMPLEXITY MIXTURES</p>
+<h2>Which mix works across tasks?</h2>
+<p>We tested 16 mixtures at a fixed size of 64K examples. A mix of two easy examples for every medium and hard example worked well across both general and reasoning tasks. The gains largely disappeared when we reused one learner’s difficulty labels for a different model.</p>
+<div class="mix"><div>Easy 50%</div><div>Medium 25%</div><div>Hard 25%</div></div>
+<details><summary>Compare mixtures across five training epochs</summary>
+<figure><a href="assets/mixtures.pdf"><img loading="lazy" src="assets/mixtures.png" alt="Mixture gains by task and epoch"></a><figcaption>Positive Complexity Mixture Gain means the model beats the weighted average of models trained on each difficulty separately.</figcaption></figure></details></section>
+<section id="method"><p class="eyebrow">03 / METHOD</p><h2>CoRAL Synthesis</h2>
+<p>We generate several questions and solutions per image, then select training examples in three steps.</p>
+<div class="factor-grid">
+<article><b>01 / Diversification</b><p>We group examples by their loss gradients on a small model. Keeping candidates from sparse clusters gives underrepresented training signals more room.</p></article>
+<article><b>02 / Quality</b><p>Two independent checks look for evidence that an answer is correct and evidence that it is wrong. Only verified examples move on.</p></article>
+<article><b>03 / Calibration</b><p>We count correct answers out of eight. Scores of 6–8 are easy, 3–5 medium and 0–2 hard. We sample from each group to match the target mix.</p></article></div>
+<figure><a href="assets/overview.pdf"><img src="assets/overview.png" alt="CoRAL generation and calibration pipeline alongside General VQA scaling results"></a>
+<figcaption>On General VQA with Qwen3.5-0.8B, CoRAL at 1K beats vanilla few-shot generation at 16K. CoRAL scores rise from 65.28 at 1K to 66.99 at 64K.</figcaption></figure>
+<details><summary>How much does diversification contribute?</summary>
+<p>We tested all eight combinations of quality filtering, diversification and calibration. Using all three gave the best score at every data scale, from 1K to 64K.</p>
+<figure><a href="assets/ablation.pdf"><img loading="lazy" src="assets/ablation.png" alt="Component ablations across five dataset sizes"></a></figure></details></section>
+<section id="results"><p class="eyebrow">04 / DATASETS &amp; RESULTS</p><h2>Generalization to unseen benchmarks</h2>
+<p>We fine-tuned Qwen3-VL-4B-Instruct separately on <strong>CoRAL-GeneralVQA</strong> (624K examples) and <strong>CoRAL-ReasoningVQA</strong> (569K math, science and chart questions).</p>
+<div class="table-wrap"><table><thead><tr><th>4B model</th><th>General · 5 tasks</th><th>Reasoning · 9 tasks</th></tr></thead>
+<tbody>
+<tr><td>Molmo2</td><td>64.04</td><td>45.54</td></tr>
+<tr><td>Mage-VL</td><td>64.37</td><td>50.44</td></tr>
+<tr><td>Gemma-4-E4B-IT</td><td>56.15</td><td>52.95</td></tr>
+<tr><td>InternVL3.5</td><td>63.40</td><td>53.57</td></tr>
+<tr><td>Qwen3-VL-4B-Instruct</td><td>67.09</td><td>53.67</td></tr>
+<tr><td>CoRAL-4B</td><td>69.10</td><td>58.97</td></tr></tbody></table></div>
+<small>Mean pass@1 (%) over five runs. CoRAL-ReasoningVQA-4B improves on the strongest evaluated baseline by 5.30 percentage points.</small></section>
+<section id="citation"><h2>Citation</h2><pre id="bibtex">@inproceedings{park2027coral,
+  title = {{CoRAL Synthesis}: Learner-Relative Calibration of Data Complexity Composition for Improving {VLM} Generalization},
+  author = {Park, Gyuwon and Kim, Hyounghun},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027}
+}</pre>
+<button id="copy-citation" class="button">Copy BibTeX</button> <small id="copy-status" role="status"></small></section>
+<footer>CoRAL Synthesis · POSTECH <a href="#top">Back to top ↑</a></footer></main></div></body></html>
