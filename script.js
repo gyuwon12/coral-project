@@ -1,12 +1,7 @@
-const sections = [...document.querySelectorAll('main section[id]')];
-const links = [...document.querySelectorAll('.toc a')];
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) {
-        for (const link of links) link.classList.toggle('active', link.hash === '#' + entry.target.id);
-      }
-    }
-  }, { rootMargin: '-5% 0px -65% 0px', threshold: 0 });
-  sections.forEach(section => observer.observe(section));
+const links = Array.from(document.querySelectorAll('.toc a'));
+function updateSection() {
+  const current = links.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= 120).pop() || links[0];
+  links.forEach(link => link.classList.toggle('active', link === current));
 }
+window.addEventListener('scroll', updateSection, {passive:true});
+updateSection();

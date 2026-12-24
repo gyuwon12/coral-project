@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supplement · CoRAL Synthesis · ICLR 2027</title>
+<link rel="icon" href="assets/coral.png"><link rel="stylesheet" href="style.css?v=3"></head>
+<body class="supp"><a href="index.html">← CoRAL Synthesis</a><h1>Supplementary results</h1><section><h2>Performance relative to the base model</h2><figure><a href="assets/learner_correctness_base_relative_performance_tricolor.png"><img src="assets/learner_correctness_base_relative_performance_tricolor.png" alt="Changes from the starting model across difficulty levels." width="2423" height="641"></a><figcaption>Changes from the starting model across difficulty levels.</figcaption></figure>
+</section><section><h2>General VQA · All 16 mixtures</h2><p>Each cell shows accuracy (%) with mixture gain in parentheses (pp). E, M and H give the relative shares of easy, medium and hard examples.</p><div class="table-wrap" tabindex="0"><table><thead><tr><th>E/M/H</th><th>Epoch 1</th><th>Epoch 2</th><th>Epoch 3</th><th>Epoch 4</th><th>Epoch 5</th><th>Mean gain</th></tr></thead><tbody><tr><td>E4/M0/H0</td><td>66.18 (0.000)</td><td>65.66 (0.000)</td><td>65.60 (0.000)</td><td>65.52 (0.000)</td><td>65.40 (0.000)</td><td>+0.000</td></tr>
+<tr><td>E3/M1/H0</td><td>65.66 (-0.294)</td><td>65.32 (-0.461)</td><td>65.77 (+0.135)</td><td>65.81 (+0.413)</td><td>65.79 (+0.184)</td><td>-0.004</td></tr>
+<tr><td>E2/M2/H0</td><td>65.62 (-0.106)</td><td>66.30 (+0.403)</td><td>65.10 (-0.576)</td><td>65.02 (-0.254)</td><td>66.48 (+0.658)</td><td>+0.025</td></tr>
+<tr><td>E3/M0/H1</td><td>65.58 (-0.081)</td><td>65.69 (-0.055)</td><td>65.78 (+0.297)</td><td>65.83 (+0.710)</td><td>65.89 (+0.727)</td><td>+0.319</td></tr>
+<tr><td>E1/M3/H0</td><td>65.50 (-0.002)</td><td>66.78 (+0.766)</td><td>65.91 (+0.197)</td><td>65.51 (+0.354)</td><td>65.60 (-0.427)</td><td>+0.177</td></tr>
+<tr class="chosen"><td>E2/M1/H1</td><td>65.13 (-0.300)</td><td>66.33 (+0.466)</td><td>66.01 (+0.494)</td><td>65.65 (+0.657)</td><td>66.61 (+1.236)</td><td>+0.511</td></tr>
+<tr><td>E0/M4/H0</td><td>65.27 (0.000)</td><td>66.13 (0.000)</td><td>65.75 (0.000)</td><td>65.04 (0.000)</td><td>66.23 (0.000)</td><td>+0.000</td></tr>
+<tr><td>E1/M1/H1</td><td>64.72 (-0.463)</td><td>66.40 (+0.464)</td><td>66.28 (+0.790)</td><td>66.36 (+1.536)</td><td>66.23 (+0.865)</td><td>+0.638</td></tr>
+<tr><td>E1/M2/H1</td><td>66.06 (+0.852)</td><td>65.29 (-0.691)</td><td>66.38 (+0.829)</td><td>65.43 (+0.553)</td><td>65.66 (+0.084)</td><td>+0.326</td></tr>
+<tr><td>E2/M0/H2</td><td>66.51 (+1.373)</td><td>65.91 (+0.076)</td><td>65.14 (-0.217)</td><td>65.72 (+1.003)</td><td>65.77 (+0.847)</td><td>+0.616</td></tr>
+<tr><td>E0/M3/H1</td><td>66.17 (+1.196)</td><td>65.55 (-0.545)</td><td>66.09 (+0.502)</td><td>65.87 (+1.109)</td><td>66.26 (+0.470)</td><td>+0.546</td></tr>
+<tr><td>E1/M1/H2</td><td>65.16 (+0.250)</td><td>64.92 (-1.028)</td><td>65.43 (+0.039)</td><td>64.48 (-0.115)</td><td>64.71 (-0.429)</td><td>-0.257</td></tr>
+<tr><td>E0/M2/H2</td><td>65.47 (+0.780)</td><td>65.95 (-0.120)</td><td>65.31 (-0.122)</td><td>65.12 (+0.646)</td><td>65.89 (+0.551)</td><td>+0.347</td></tr>
+<tr><td>E1/M0/H3</td><td>66.11 (+1.494)</td><td>66.96 (+1.041)</td><td>66.39 (+1.157)</td><td>66.08 (+1.762)</td><td>65.95 (+1.263)</td><td>+1.343</td></tr>
+<tr><td>E0/M1/H3</td><td>65.43 (+1.035)</td><td>65.66 (-0.378)</td><td>67.02 (+1.752)</td><td>65.64 (+1.437)</td><td>65.43 (+0.536)</td><td>+0.876</td></tr>
+<tr><td>E0/M0/H4</td><td>64.10 (0.000)</td><td>66.01 (0.000)</td><td>65.11 (0.000)</td><td>63.92 (0.000)</td><td>64.45 (0.000)</td><td>+0.000</td></tr>
+</tbody></table></div></section><section><h2>Reasoning VQA · All 16 mixtures</h2><p>Each cell shows accuracy (%) with mixture gain in parentheses (pp). E, M and H give the relative shares of easy, medium and hard examples.</p><div class="table-wrap" tabindex="0"><table><thead><tr><th>E/M/H</th><th>Epoch 1</th><th>Epoch 2</th><th>Epoch 3</th><th>Epoch 4</th><th>Epoch 5</th><th>Mean gain</th></tr></thead><tbody><tr><td>E4/M0/H0</td><td>49.36 (0.000)</td><td>48.99 (0.000)</td><td>49.89 (0.000)</td><td>49.74 (0.000)</td><td>49.91 (0.000)</td><td>+0.000</td></tr>
+<tr><td>E3/M1/H0</td><td>49.19 (+0.249)</td><td>50.70 (+1.576)</td><td>50.76 (+1.020)</td><td>50.51 (+0.711)</td><td>50.40 (+0.434)</td><td>+0.798</td></tr>
+<tr><td>E2/M2/H0</td><td>49.84 (+1.311)</td><td>49.18 (-0.076)</td><td>49.69 (+0.104)</td><td>50.52 (+0.661)</td><td>49.98 (-0.031)</td><td>+0.394</td></tr>
+<tr><td>E3/M0/H1</td><td>48.43 (-0.360)</td><td>49.22 (+0.314)</td><td>49.26 (-0.274)</td><td>50.15 (+0.661)</td><td>49.58 (+0.070)</td><td>+0.082</td></tr>
+<tr><td>E1/M3/H0</td><td>49.37 (+1.258)</td><td>49.10 (-0.283)</td><td>49.62 (+0.182)</td><td>49.18 (-0.743)</td><td>49.91 (-0.149)</td><td>+0.053</td></tr>
+<tr class="chosen"><td>E2/M1/H1</td><td>49.24 (+0.855)</td><td>50.18 (+1.146)</td><td>49.70 (+0.315)</td><td>49.69 (+0.141)</td><td>49.56 (+0.005)</td><td>+0.493</td></tr>
+<tr><td>E0/M4/H0</td><td>47.70 (0.000)</td><td>49.52 (0.000)</td><td>49.29 (0.000)</td><td>49.98 (0.000)</td><td>50.11 (0.000)</td><td>+0.000</td></tr>
+<tr><td>E1/M1/H1</td><td>48.02 (-0.038)</td><td>48.22 (-0.833)</td><td>49.57 (+0.353)</td><td>49.20 (-0.275)</td><td>49.05 (-0.390)</td><td>-0.237</td></tr>
+<tr><td>E1/M2/H1</td><td>47.92 (-0.044)</td><td>48.98 (-0.193)</td><td>49.20 (-0.041)</td><td>49.39 (-0.214)</td><td>49.68 (+0.075)</td><td>-0.083</td></tr>
+<tr><td>E2/M0/H2</td><td>46.93 (-1.299)</td><td>48.88 (+0.057)</td><td>48.66 (-0.525)</td><td>49.13 (-0.102)</td><td>48.73 (-0.368)</td><td>-0.447</td></tr>
+<tr><td>E0/M3/H1</td><td>48.11 (+0.561)</td><td>48.20 (-1.098)</td><td>48.70 (-0.387)</td><td>47.99 (-1.677)</td><td>48.28 (-1.379)</td><td>-0.796</td></tr>
+<tr><td>E1/M1/H2</td><td>48.09 (+0.267)</td><td>47.72 (-1.233)</td><td>48.92 (-0.119)</td><td>48.87 (-0.424)</td><td>49.06 (-0.088)</td><td>-0.319</td></tr>
+<tr><td>E0/M2/H2</td><td>48.65 (+1.250)</td><td>48.65 (-0.430)</td><td>48.95 (+0.066)</td><td>49.32 (-0.030)</td><td>48.44 (-0.759)</td><td>+0.019</td></tr>
+<tr><td>E1/M0/H3</td><td>47.67 (-0.001)</td><td>48.38 (-0.350)</td><td>48.48 (-0.353)</td><td>49.04 (+0.069)</td><td>48.74 (+0.044)</td><td>-0.118</td></tr>
+<tr><td>E0/M1/H3</td><td>48.41 (+1.152)</td><td>48.27 (-0.592)</td><td>48.44 (-0.247)</td><td>48.33 (-0.707)</td><td>47.96 (-0.785)</td><td>-0.236</td></tr>
+<tr><td>E0/M0/H4</td><td>47.11 (0.000)</td><td>48.65 (0.000)</td><td>48.48 (0.000)</td><td>48.72 (0.000)</td><td>48.29 (0.000)</td><td>+0.000</td></tr>
+</tbody></table></div></section><section><h2>How well do difficulty labels transfer?</h2><figure><a href="assets/lfm25vl450m_complexity_mixture_gain_general_ood_epochs.png"><img src="assets/lfm25vl450m_complexity_mixture_gain_general_ood_epochs.png" alt="LFM2.5-VL-450M with labels from Qwen3.5-0.8B" width="2608" height="597"></a><figcaption>LFM2.5-VL-450M with labels from Qwen3.5-0.8B</figcaption></figure>
+<figure><a href="assets/qwen3vl4b_complexity_mixture_gain_ood_epochs.png"><img src="assets/qwen3vl4b_complexity_mixture_gain_ood_epochs.png" alt="Qwen3-VL-4B-Instruct with its own labels" width="2608" height="597"></a><figcaption>Qwen3-VL-4B-Instruct with its own labels</figcaption></figure>
+<figure><a href="assets/internvl35_1b_complexity_mixture_gain_ood_epochs.png"><img src="assets/internvl35_1b_complexity_mixture_gain_ood_epochs.png" alt="InternVL3.5-1B with its own labels" width="2604" height="536"></a><figcaption>InternVL3.5-1B with its own labels</figcaption></figure>
+</section><section><h2>Complexity measures relative to the base model</h2><div class="table-wrap" tabindex="0"><table><thead><tr><th>Measure</th><th>General OOD · R² / ρ</th><th>Reasoning OOD · R² / ρ</th><th>Reasoning ID · R² / ρ</th></tr></thead><tbody><tr><td>Token Length</td><td>0.346 / -0.539</td><td>0.353 / -0.586</td><td>0.225 / -0.508</td></tr>
+<tr><td>Tree Instruct</td><td>0.345 / -0.541</td><td>0.369 / -0.593</td><td>0.224 / -0.489</td></tr>
+<tr><td>InsTag</td><td>0.254 / -0.539</td><td>0.356 / -0.595</td><td>0.268 / -0.545</td></tr>
+<tr><td>Segmentation Mask Count</td><td>0.030 / 0.172</td><td>0.132 / 0.381</td><td>0.192 / 0.429</td></tr>
+<tr><td>Edge Density</td><td>0.221 / -0.500</td><td>0.409 / -0.619</td><td>0.304 / -0.548</td></tr>
+<tr><td>Subband Entropy</td><td>0.324 / -0.530</td><td>0.279 / -0.427</td><td>0.272 / -0.527</td></tr>
+<tr><td>PPL</td><td>0.343 / -0.564</td><td>0.352 / -0.595</td><td>0.225 / -0.503</td></tr>
+<tr><td>IFD</td><td>0.348 / -0.587</td><td>0.355 / -0.593</td><td>0.243 / -0.511</td></tr>
+<tr><td>Gradient Norm</td><td>0.331 / 0.490</td><td>0.370 / 0.575</td><td>0.255 / 0.509</td></tr>
+<tr><td>Conflict Severity</td><td>0.326 / 0.536</td><td>0.070 / 0.197</td><td>0.073 / 0.243</td></tr>
+</tbody></table></div></section><section><h2>Inspect the measure scatter plots</h2><figure><a href="assets/all_complexity_measures_64k_full_relative_ood.png"><img src="assets/all_complexity_measures_64k_full_relative_ood.png" alt="Subset scores and relative performance on unseen benchmarks." width="1291" height="2708"></a><figcaption>Subset scores and relative performance on unseen benchmarks.</figcaption></figure>
+<figure><a href="assets/all_complexity_measures_64k_base_relative_id.png"><img src="assets/all_complexity_measures_64k_base_relative_id.png" alt="Subset scores and in-domain performance." width="1302" height="2708"></a><figcaption>Subset scores and in-domain performance.</figcaption></figure>
+</section><section><h2>Cross-modal diversification experiments</h2><figure class="square"><a href="assets/modality_gradient_diversity_paper.png"><img src="assets/modality_gradient_diversity_paper.png" alt="Gradient diversity as image and text diversity vary." width="3128" height="879"></a><figcaption>Gradient diversity as image and text diversity vary.</figcaption></figure>
+<h3>Qwen3.5-0.8B</h3><div class="table-wrap" tabindex="0"><table><thead><tr><th>Component</th><th>Gradient dimension</th><th>Share</th></tr></thead><tbody><tr><td>Vision Encoder</td><td>88,004,352</td><td>10.32%</td></tr>
+<tr><td>Projector</td><td>12,588,544</td><td>1.48%</td></tr>
+<tr><td>Language Model</td><td>752,393,024</td><td>88.21%</td></tr>
+<tr><td>Full VLM</td><td>852,985,920</td><td>100%</td></tr>
+</tbody></table></div><p>LI and HI indicate low and high image diversity. LT and HT indicate low and high text diversity.</p><h3>G-Vendi at 64K</h3><div class="table-wrap" tabindex="0"><table><thead><tr><th>Component</th><th>LI/HT</th><th>HI/LT</th><th>HI/HT</th></tr></thead><tbody><tr><th colspan="4">General VQA</th></tr><tr><td>Vision</td><td>927.87</td><td>928.11</td><td>929.34</td></tr>
+<tr><td>Projector</td><td>907.44</td><td>904.84</td><td>914.74</td></tr>
+<tr><td>Language Model</td><td>505.95</td><td>481.48</td><td>511.35</td></tr>
+<tr><td>Vision + Projector</td><td>929.95</td><td>930.23</td><td>931.46</td></tr>
+<tr><td>Projector + Language Model</td><td>507.97</td><td>483.60</td><td>513.38</td></tr>
+<tr><td>Vision + Language Model</td><td>628.54</td><td>607.61</td><td>636.61</td></tr>
+<tr><td>Full VLM</td><td>755.28</td><td>746.22</td><td>756.32</td></tr>
+<tr><th colspan="4">Reasoning VQA</th></tr><tr><td>Vision</td><td>745.60</td><td>702.59</td><td>707.47</td></tr>
+<tr><td>Projector</td><td>771.79</td><td>760.76</td><td>775.96</td></tr>
+<tr><td>Language Model</td><td>620.83</td><td>594.80</td><td>645.45</td></tr>
+<tr><td>Vision + Projector</td><td>752.35</td><td>710.22</td><td>715.31</td></tr>
+<tr><td>Projector + Language Model</td><td>622.21</td><td>596.35</td><td>646.91</td></tr>
+<tr><td>Vision + Language Model</td><td>680.70</td><td>653.58</td><td>696.41</td></tr>
+<tr><td>Full VLM</td><td>853.43</td><td>843.13</td><td>857.53</td></tr>
+</tbody></table></div><h3>General VQA by proxy model</h3><div class="table-wrap" tabindex="0"><table><thead><tr><th>Proxy</th><th>Learner</th><th>1K</th><th>4K</th><th>8K</th><th>16K</th><th>64K</th></tr></thead><tbody><tr><td>Qwen3.5-0.8B</td><td>Qwen3-VL-4B-Instruct</td><td>71.68</td><td>71.78</td><td>71.83</td><td>72.14</td><td>72.51</td></tr>
+<tr><td>Qwen3-VL-4B</td><td>Qwen3-VL-4B-Instruct</td><td>72.00</td><td>72.05</td><td>72.13</td><td>72.22</td><td>72.81</td></tr>
+</tbody></table></div></section><section><h2>Compare all eight combinations of pipeline components</h2>
+<p>We tested all eight combinations of quality filtering, diversification and calibration. Using all three gave the best score at every data scale, from 1K to 64K.</p>
+<figure><a href="assets/ablation.pdf"><img src="assets/ablation.png" alt="Component ablations across five dataset sizes"></a></figure></section><section><h2>Full model names and standard errors · General VQA</h2><div class="table-wrap" tabindex="0"><table><thead><tr><th>Model</th><th>RealWorldQA</th><th>MMStar</th><th>MMBench EN</th><th>HallusionBench</th><th>SimpleVQA</th><th>Avg.</th></tr></thead><tbody><tr><td>Qwen3-VL-4B-Instruct</td><td>71.29 (0.28)</td><td>65.96 (0.12)</td><td>88.80 (0.07)</td><td>62.02 (0.33)</td><td>47.37 (0.29)</td><td>67.09 (0.07)</td></tr>
+<tr><td>Molmo2-4B</td><td>75.95 (0.23)</td><td>62.04 (0.49)</td><td>87.92 (0.16)</td><td>59.47 (1.35)</td><td>34.83 (0.20)</td><td>64.04 (0.36)</td></tr>
+<tr><td>Mage-VL-4B</td><td>73.15 (0.21)</td><td>66.35 (0.28)</td><td>87.54 (0.23)</td><td>63.29 (0.41)</td><td>31.53 (0.60)</td><td>64.37 (0.35)</td></tr>
+<tr><td>Gemma-4-E4B-IT</td><td>54.88 (0.33)</td><td>59.09 (0.33)</td><td>74.88 (0.16)</td><td>61.10 (0.38)</td><td>30.81 (0.28)</td><td>56.15 (0.11)</td></tr>
+<tr><td>InternVL3.5-4B</td><td>66.20 (0.16)</td><td>65.72 (0.16)</td><td>86.00 (0.03)</td><td>60.14 (0.29)</td><td>38.93 (0.05)</td><td>63.40 (0.10)</td></tr>
+<tr class="chosen"><td>CoRAL-GeneralVQA-4B</td><td>74.20 (0.25)</td><td>68.79 (0.49)</td><td>89.25 (0.08)</td><td>65.72 (0.40)</td><td>47.52 (0.39)</td><td>69.10 (0.16)</td></tr>
+</tbody></table></div></section><section><h2>Full model names and standard errors · Reasoning VQA</h2><div class="table-wrap" tabindex="0"><table><thead><tr><th>Model</th><th>DynaMath</th><th>MathVision</th><th>MathVerse</th><th>MMMU</th><th>MMMU Pro-V</th><th>MMSci</th><th>CharXiv DQ</th><th>CharXiv RQ</th><th>InfoVQA</th><th>Avg.</th></tr></thead><tbody><tr><td>Qwen3-VL-4B-Instruct</td><td>59.10 (0.20)</td><td>36.97 (3.87)</td><td>42.65 (0.12)</td><td>58.13 (0.34)</td><td>26.31 (0.30)</td><td>73.05 (0.24)</td><td>77.53 (0.10)</td><td>34.06 (0.47)</td><td>75.23 (0.11)</td><td>53.67 (0.45)</td></tr>
+<tr><td>Molmo2-4B</td><td>47.93 (0.17)</td><td>24.28 (0.85)</td><td>30.58 (0.33)</td><td>51.60 (0.22)</td><td>19.90 (0.16)</td><td>64.69 (0.18)</td><td>77.23 (0.62)</td><td>33.90 (0.92)</td><td>59.77 (0.27)</td><td>45.54 (0.18)</td></tr>
+<tr><td>Mage-VL-4B</td><td>56.24 (0.30)</td><td>23.88 (0.20)</td><td>40.95 (0.37)</td><td>51.87 (0.53)</td><td>26.00 (0.28)</td><td>66.12 (0.31)</td><td>75.74 (0.45)</td><td>35.28 (0.29)</td><td>77.92 (0.55)</td><td>50.44 (0.33)</td></tr>
+<tr><td>Gemma-4-E4B-IT</td><td>66.33 (0.15)</td><td>41.45 (0.63)</td><td>54.64 (0.20)</td><td>57.04 (1.05)</td><td>28.44 (0.21)</td><td>63.80 (1.81)</td><td>83.44 (0.10)</td><td>36.18 (0.42)</td><td>45.23 (0.20)</td><td>52.95 (0.32)</td></tr>
+<tr><td>InternVL3.5-4B</td><td>59.81 (0.13)</td><td>32.89 (0.43)</td><td>37.78 (0.10)</td><td>57.62 (1.08)</td><td>31.79 (0.06)</td><td>70.29 (0.40)</td><td>76.11 (0.02)</td><td>42.60 (0.15)</td><td>73.22 (0.03)</td><td>53.57 (0.14)</td></tr>
+<tr class="chosen"><td>CoRAL-ReasoningVQA-4B</td><td>66.05 (0.20)</td><td>42.17 (0.67)</td><td>52.23 (0.20)</td><td>58.31 (0.42)</td><td>34.84 (0.30)</td><td>73.72 (0.12)</td><td>81.60 (0.15)</td><td>42.08 (0.27)</td><td>79.69 (0.15)</td><td>58.97 (0.08)</td></tr>
+</tbody></table></div></section><section><h2>Training data by source</h2><h3>Controlled study</h3><div class="table-wrap" tabindex="0"><table><thead><tr><th>Source</th><th>Images</th><th>QA samples</th></tr></thead><tbody><tr><th colspan="3">General VQA</th></tr><tr><td>GQA</td><td>72,140</td><td>423,379</td></tr>
+<tr><td>VQAv2</td><td>122,693</td><td>654,212</td></tr>
+<tr><td>Total</td><td>194,833</td><td>1,077,591</td></tr>
+<tr><th colspan="3">Reasoning VQA</th></tr><tr><td>MathVista</td><td>6,107</td><td>78,657</td></tr>
+<tr><td>We-Math2.0-Standard</td><td>5,843</td><td>66,048</td></tr>
+<tr><td>UniGeo</td><td>9,543</td><td>72,893</td></tr>
+<tr><td>GeoQA3-English</td><td>4,985</td><td>37,751</td></tr>
+<tr><td>VLMsAreBlind</td><td>3,876</td><td>49,019</td></tr>
+<tr><td>ScienceQA</td><td>10,332</td><td>127,251</td></tr>
+<tr><td>AI2D</td><td>4,060</td><td>51,947</td></tr>
+<tr><td>TQA</td><td>2,749</td><td>37,936</td></tr>
+<tr><td>FigureQA</td><td>140,000</td><td>476,573</td></tr>
+<tr><td>Total</td><td>187,495</td><td>998,075</td></tr>
+</tbody></table></div><h3>CoRAL datasets</h3><div class="table-wrap" tabindex="0"><table><thead><tr><th>Source</th><th>Images</th><th>QA samples</th><th>License</th></tr></thead><tbody><tr><th colspan="4">General VQA</th></tr><tr><td>VQAv2</td><td>75,888</td><td>377,716</td><td>CC BY 4.0 (annotations)</td></tr>
+<tr><td>GQA</td><td>49,112</td><td>246,412</td><td>--</td></tr>
+<tr><td>Total</td><td>125,000</td><td>624,128</td><td></td></tr>
+<tr><th colspan="4">Reasoning VQA: Math</th></tr><tr><td>GeoQA3-English</td><td>4,954</td><td>30,396</td><td>--</td></tr>
+<tr><td>UniGeo</td><td>9,506</td><td>47,219</td><td>--</td></tr>
+<tr><td>MathVista</td><td>6,141</td><td>50,832</td><td>CC BY-SA 4.0</td></tr>
+<tr><td>VLMsAreBlind</td><td>3,696</td><td>28,927</td><td>MIT</td></tr>
+<tr><td>We-Math2.0-Standard</td><td>5,827</td><td>36,565</td><td>CC BY-NC 4.0</td></tr>
+<tr><th colspan="4">Reasoning VQA: Science</th></tr><tr><td>AI2D</td><td>4,058</td><td>27,301</td><td>CC BY-SA</td></tr>
+<tr><td>TQA</td><td>2,749</td><td>19,163</td><td>CC BY-NC 3.0</td></tr>
+<tr><td>ScienceQA</td><td>10,297</td><td>64,261</td><td>CC BY-NC-SA 4.0</td></tr>
+<tr><th colspan="4">Reasoning VQA: Chart</th></tr><tr><td>FigureQA</td><td>33,376</td><td>131,819</td><td>--</td></tr>
+<tr><td>ChartBench</td><td>66,624</td><td>132,778</td><td>MIT</td></tr>
+<tr><td>Total</td><td>147,228</td><td>569,261</td><td></td></tr>
+</tbody></table></div></section><a href="index.html">← CoRAL Synthesis</a></body></html>
